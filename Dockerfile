@@ -4,7 +4,7 @@ ENV TYPECHO_INSTALL=1 \
     TYPECHO_DB_FILE=/app/usr/typecho.db \
     TYPECHO_USER_NAME=admin \
     TYPECHO_USER_MAIL=qdmzhost@gmail.com \
-    TYPECHO_SITE_URL=https://typecho-nexa.nexaclouds.online
+    TYPECHO_SITE_URL=https://typecho-blog.nexaclouds.online
 RUN apk add --no-cache bash curl unzip php82 php82-pdo php82-pdo_sqlite php82-sqlite3 php82-mbstring php82-curl php82-session php82-tokenizer php82-xml php82-dom php82-simplexml php82-xmlwriter php82-xmlreader php82-ctype php82-fileinfo php82-openssl \
  && ln -s /usr/bin/php82 /usr/bin/php \
  && mkdir -p /app \
