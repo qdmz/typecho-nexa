@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>御品VPS · NexaCloud 演示站</title>
+<style>
+  body{margin:0;min-height:100vh;background:#0b0f17;color:#e6edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+  main{max-width:760px;width:100%;background:#111827;border:1px solid #1f2937;border-radius:20px;padding:40px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  h1{margin:0 0 12px;font-size:34px;line-height:1.25}
+  .sub{color:#9ca3af;margin:0 0 28px;line-height:1.7}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:24px 0}
+  .card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:18px}
+  .card b{display:block;font-size:26px;margin-bottom:6px;color:#38bdf8}
+  .card span{color:#9ca3af;font-size:14px}
+  p{line-height:1.8;color:#cbd5e1}
+  .links{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  a{color:#0b0f17;background:#38bdf8;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px}
+  a.ghost{background:transparent;color:#38bdf8;border:1px solid #38bdf8}
+  footer{margin-top:32px;color:#64748b;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>御品VPS · NexaCloud 演示站</h1>
+  <p class="sub">这是部署在 nexaclouds.online 免费档上的静态演示页面，用于验证免费档静态站点的公网访问效果。</p>
+  <div class="grid">
+    <div class="card"><b>5 个项目</b><span>免费档项目数量</span></div>
+    <div class="card"><b>100 万请求</b><span>每月请求额度</span></div>
+    <div class="card"><b>100GB 流量</b><span>每月流量额度</span></div>
+  </div>
+  <p>说明：原计划在此部署 Typecho 博客，但该平台无原生 PHP 支持，改走 Docker 容器时镜像上传多次失败（503 / 长时间卡住），因此 Typecho 未能部署，本页改为静态演示站。</p>
+  <div class="links">
+    <a href="https://qdmz.lxi.be">访问 qdmz.lxi.be</a>
+    <a class="ghost" href="https://ypvps.com">访问御品VPS ypvps.com</a>
+  </div>
+  <footer>Powered by NexaCloud Free · 静态演示页</footer>
+</main>
+</body>
+</html>
